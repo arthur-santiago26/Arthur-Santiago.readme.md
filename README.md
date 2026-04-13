@@ -16,4 +16,4 @@ Estudante de ADS, curioso por natureza e apaixonado por resolver problemas com c
 
 ## 📫 Me encontre
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arthurvp87)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arthur_vp87)
